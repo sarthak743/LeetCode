@@ -1,3 +1,5 @@
+//using string as stack
+
 class Solution {
 public:
     bool helper(char a, char b){
@@ -8,23 +10,16 @@ public:
     }
 
     string resultingString(string s) {
-        stack<char> st;
+        string res = "";
         for(int i=0; i<s.size(); i++){
-            if(st.empty())
-                st.push(s[i]);
-            else if(helper(s[i], st.top()))
-                st.pop();
+            if(!res.size())
+                res += s[i];
+            else if(helper(s[i], res.back()))
+                res.pop_back();
             else
-                st.push(s[i]);
+                res += s[i];
         }
 
-        string res;
-        while(!st.empty()){
-            res += st.top();
-            st.pop();
-        }            
-
-        reverse(res.begin(), res.end());
         return res;
     }
 };
