@@ -379,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/sarthak743/LeetCode/tree/master/0069-sqrtx) |
 | [0171-excel-sheet-column-number](https://github.com/sarthak743/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [0231-power-of-two](https://github.com/sarthak743/LeetCode/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/sarthak743/LeetCode/tree/master/0319-bulb-switcher) |
 | [0445-add-two-numbers-ii](https://github.com/sarthak743/LeetCode/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sarthak743/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sarthak743/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -619,6 +620,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/sarthak743/LeetCode/tree/master/0319-bulb-switcher) |
 | [3828-final-element-after-subarray-deletions](https://github.com/sarthak743/LeetCode/tree/master/3828-final-element-after-subarray-deletions) |
 ## Linked List
 |  |
